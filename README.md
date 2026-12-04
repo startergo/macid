@@ -1,6 +1,6 @@
-# hackident
+# macid
 
-**`macid` — the identifier part of Hackintool's System report as a command-line tool, for Mac OS X 10.6 Snow Leopard and later.**
+**The identifier part of Hackintool's System report as a command-line tool, for Mac OS X 10.6 Snow Leopard and later.**
 
 Hackintool needs macOS 12 or newer. `macid` is a single C binary that reads the same Mac identifiers and iMessage keys from the IORegistry, and decodes, generates and verifies serials with the same [macserial](https://github.com/acidanthera/OpenCorePkg/tree/master/Utilities/macserial), bundled here in `MacSerial/`, on any Intel Mac from 10.6 up (32- and 64-bit) and on Apple Silicon under Rosetta 2. It has no GUI, so it also works over SSH and in scripts.
 
